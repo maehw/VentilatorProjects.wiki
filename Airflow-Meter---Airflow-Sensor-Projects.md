@@ -17,4 +17,4 @@
 
 # How it works?
 
-TBC
+* [Sensiron Application Note for SDP600 and SDP1000 Series - Measuring Flow in a Bypass Configuration](https://www.sensirion.com/fileadmin/user_upload/customers/sensirion/Dokumente/8_Differential_Pressure/Application_Notes/Sensirion_Differential_Pressure_Sensors_SDP600_1000_Bypass_Configurat.pdf)
