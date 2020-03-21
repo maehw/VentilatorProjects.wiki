@@ -49,3 +49,6 @@ No details?
 ## Pandemic Ventilator Project, PvP (2007-2020)
 * [Blog](https://panvent.blogspot.com/)
 * [Instructables "The Pandemic Ventilator"](https://www.instructables.com/id/The-Pandemic-Ventilator/)
+
+## Science Papers
+* [A new compact and low-cost respirator concept for one way usage](https://www.sciencedirect.com/science/article/pii/S2405896318333214)
