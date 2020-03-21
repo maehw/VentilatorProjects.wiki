@@ -1,4 +1,3 @@
-# Ventilator Projects
 List of DIY, low resource, low cost ventilator projects (to be continued).
 
 ## German Hackathon WirVsVirus (2020)
