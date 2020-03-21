@@ -8,6 +8,7 @@
 ## Modules
 
 * [Sensiron Mass Flow Meters for Gases](https://www.sensirion.com/en/flow-sensors/mass-flow-meters-for-gases/)
+* [Sensiron Raspberry Pi Integration](https://developer.sensirion.com/platforms/raspberry-pi/raspberry-pi-tutorial-using-flow-sensors/)
 
 
 ## Sensors
