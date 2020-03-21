@@ -18,6 +18,7 @@ List of DIY, low resource, low cost ventilator projects (to be continued).
 
 ## Low-Cost Open-Source Ventilator-ish Device (2020)
 * [github](https://github.com/jcl5m1/ventilator)
+* [YouTube introduction video](https://www.youtube.com/watch?time_continue=68&v=n57u1NvXBgw&feature=emb_logo)
 
 ## Project Open Air (2020)
 No details?
