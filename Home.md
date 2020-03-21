@@ -25,6 +25,7 @@ No details?
 * [Homepage](https://www.projectopenair.org/)
 
 ## Open Source Ventilator Ireland (2020)
+*  "This project was initiated by the COVID-19 global pandemic as a result of a community discussion within a Facebook group called Open Source COVID-19 Medical Supplies (OSCMS). This group rapidly grew and currently is targeting the development of a number of different COVID-19 related medical supplies."
 * low-resource Field Emergency Ventilator (FEV) 
 * uses Bag Valve Mask (BVM) [wikipedia](https://en.wikipedia.org/wiki/Bag_valve_mask)
 * the current focus seems to be on the mechanical part
