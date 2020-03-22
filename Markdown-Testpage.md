@@ -1,6 +1,6 @@
 | Ich bin eine | kleine | Tabelle |
 | ------------ | ------ | ------- |
-| hier         |        |         |
-| stehen       |        |         |
-| Testdaten    |        |         |
+| hier         |      1 | noch mehr Daten |
+| stehen       |      2 |       x |
+| Testdaten    |      3 |       Y |
 
