@@ -2,6 +2,7 @@ List of DIY, low resource, low cost ventilator projects (to be continued).
 
 ## German Hackathon WirVsVirus (2020)
 * has project groups working on the topic
+* [github DIY-Beatmungsgerät](https://github.com/DIY-Beatmungsgerat/diy-beatmungsgeraet)
 * [homepage](https://wirvsvirushackathon.org/)
 * [twitter @WirvsVirusHack](https://twitter.com/WirvsVirusHack)
 
