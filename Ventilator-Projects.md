@@ -40,8 +40,9 @@ No details?
 * [github](https://github.com/ermtl/Open-Source-Ventilator)
 * [YouTube demo video](https://www.youtube.com/watch?feature=player_embedded&v=izh4YnG1fPI)
 
-## Rice University (2019)
-[Student invention gives patients the breath of life](https://news.rice.edu/2019/05/01/student-invention-gives-patients-the-breath-of-life-2/)
+## Rice University / OEDK ApolloBVM - Automated Bag Valve Mask (2019)
+* [Google Docs document](https://docs.google.com/document/d/1-DRXnVkJOlDCmvTzh-DgWDxeLSrZTiBYyH0ypzv8tNA/)
+* [Student invention gives patients the breath of life](https://news.rice.edu/2019/05/01/student-invention-gives-patients-the-breath-of-life-2/)
 
 ## MIT: Design and Prototyping of a Low-cost Portable Mechanical Ventilator (2010)
 * [research paper](https://web.mit.edu/2.75/projects/DMD_2010_Al_Husseini.pdf)
