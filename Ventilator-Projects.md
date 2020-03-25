@@ -13,6 +13,9 @@ List of DIY, low resource, low cost ventilator projects (to be continued).
 * [Google Docs document - main document](https://coronavirustechhandbook.com/home)
 * [Google Docs document - about ventilators](https://coronavirustechhandbook.com/ventilators)
 
+## Open Source Covid-19 Ventilator Canada (2020)
+* https://open-source-covid-19-ventilator-canada.mn.co/
+
 ## OpenRespirator (2020)
 * [github](https://github.com/brentjackson/OpenRespirator)
 * [github wiki](https://github.com/brentjackson/OpenRespirator/wiki)
